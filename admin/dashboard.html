@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dashboard | Operations</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body data-page="dashboard">
+    <div class="admin-layout">
+        <aside class="sidebar"><a class="admin-brand" href="dashboard.html"><img src="../v2/logo-flanora.png"
+                    alt="Flanora"><span>FLANORA<small>operations portal</small></span></a>
+            <nav class="sidebar-nav"><a aria-current="page" href="dashboard.html">Dashboard</a><a
+                    href="stores.html">Stores</a><a href="deliveries.html">Deliveries</a></nav><button
+                class="logout-btn" type="button">Log out</button>
+        </aside>
+        <main class="admin-main">
+            <header class="topbar">
+                <h1>Dashboard</h1>
+                <div class="topbar-meta"><span class="user-name"></span><span class="role-chip role-name"></span></div>
+            </header>
+            <div class="page">
+                <div class="page-heading">
+                    <div><span class="eyebrow">Today at a glance</span>
+                        <h2>Keep the route moving.</h2>
+                    </div><a class="btn btn-primary" href="stores-form.html">+ Add store</a>
+                </div>
+                <section class="grid kpi-grid">
+                    <article class="kpi"><span>Total active stores</span><strong data-kpi="totalStores">–</strong>
+                    </article>
+                    <article class="kpi"><span>Visits today</span><strong data-kpi="visitsToday">–</strong></article>
+                    <article class="kpi"><span>Needs delivery</span><strong data-kpi="needsDelivery">–</strong>
+                    </article>
+                    <article class="kpi"><span>Delivered today</span><strong data-kpi="completedDeliveries">–</strong>
+                    </article>
+                </section>
+                <section class="grid two-col">
+                    <article class="panel">
+                        <h3>Visits over the last 14 days</h3>
+                        <div class="chart" id="visitChart">
+                            <div class="empty">Loading…</div>
+                        </div>
+                    </article>
+                    <article class="panel">
+                        <h3>Recent activity</h3>
+                        <div class="activity" id="activityList">
+                            <div class="empty">Loading…</div>
+                        </div>
+                    </article>
+                </section>
+                <section class="panel" style="margin-top:18px">
+                    <h3>Delivery status breakdown</h3>
+                    <div id="deliveryBreakdown"></div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <nav class="mobile-nav"><a aria-current="page" href="dashboard.html"><b>⌂</b>Dashboard</a><a
+            href="stores.html"><b>□</b>Stores</a><a href="deliveries.html"><b>→</b>Deliveries</a><a class="logout-btn"
+            href="#"><b>×</b>Log out</a></nav>
+    <p class="toast" id="toast" hidden></p>
+    <script src="admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+{
+    "name": "aquariz-local-operations",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Local MVP operations portal for Aquariz and Flanora",
+    "main": "local-server.js",
+    "scripts": {
+        "start": "node local-server.js",
+        "reset-db": "node -e \"require('fs').rmSync('local-data/operations.json', { force: true }); console.log('Local database removed.')\""
+    },
+    "dependencies": {
+        "dotenv": "^16.4.7",
+        "express": "^4.21.2"
+    }
+}

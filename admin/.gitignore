@@ -1,0 +1,6 @@
+.env
+local-data/*.sqlite
+local-data/*.sqlite-shm
+local-data/*.sqlite-wal
+local-data/operations.json
+node_modules/

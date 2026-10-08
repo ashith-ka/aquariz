@@ -30,3 +30,5 @@ Thumbs.db
 
 # Sitemap XML (generated)
 sitemap.xml
+
+*.md

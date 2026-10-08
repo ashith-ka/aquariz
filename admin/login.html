@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sign in | Operations</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body data-page="login">
+    <main class="auth-page">
+        <section class="auth-card"><img class="auth-logo" src="../v2/Aquariz%20logo%20white.jpg" alt="Aquariz"><span
+                class="eyebrow">Internal operations</span>
+            <h1>Staff sign in</h1>
+            <p class="muted">Field visits, stores, and delivery work in one place.</p>
+            <form id="loginForm">
+                <div class="field"><label for="username">Username</label><input id="username" name="username"
+                        autocomplete="username" required></div>
+                <div class="field"><label for="password">Password</label><input id="password" name="password"
+                        type="password" autocomplete="current-password" required></div>
+                <p class="form-error" id="loginError" aria-live="polite"></p><button class="btn btn-primary"
+                    type="submit">Sign in</button>
+            </form>
+        </section>
+    </main>
+    <script src="admin.js"></script>
+</body>
+
+</html>

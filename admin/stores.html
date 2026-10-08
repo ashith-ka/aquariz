@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Stores | Operations</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body data-page="stores">
+    <div class="admin-layout">
+        <aside class="sidebar"><a class="admin-brand" href="dashboard.html"><img src="../v2/logo-flanora.png"
+                    alt="Flanora"><span>FLANORA<small>operations portal</small></span></a>
+            <nav class="sidebar-nav"><a href="dashboard.html">Dashboard</a><a aria-current="page"
+                    href="stores.html">Stores</a><a href="deliveries.html">Deliveries</a></nav><button
+                class="logout-btn" type="button">Log out</button>
+        </aside>
+        <main class="admin-main">
+            <header class="topbar">
+                <h1>Stores</h1>
+                <div class="topbar-meta"><span class="user-name"></span><span class="role-chip role-name"></span></div>
+            </header>
+            <div class="page">
+                <div class="page-heading">
+                    <div><span class="eyebrow">Retail network</span>
+                        <h2>Know every stop.</h2>
+                    </div><a class="btn btn-primary" href="stores-form.html">+ Add store</a>
+                </div>
+                <section class="panel">
+                    <div class="filters"><input id="storeSearch" placeholder="Search shop, contact, or phone"
+                            aria-label="Search stores"><a class="btn btn-quiet" href="stores.html">Reset</a></div>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Shop</th>
+                                    <th>Salesman</th>
+                                    <th>Last visit</th>
+                                    <th>Delivery</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody id="storeList">
+                                <tr>
+                                    <td colspan="5">
+                                        <div class="empty">Loading stores…</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <nav class="mobile-nav"><a href="dashboard.html"><b>⌂</b>Dashboard</a><a aria-current="page"
+            href="stores.html"><b>□</b>Stores</a><a href="deliveries.html"><b>→</b>Deliveries</a><a class="logout-btn"
+            href="#"><b>×</b>Log out</a></nav>
+    <p class="toast" id="toast" hidden></p>
+    <script src="admin.js"></script>
+</body>
+
+</html>

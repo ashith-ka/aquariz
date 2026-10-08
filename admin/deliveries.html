@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Deliveries | Operations</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body data-page="deliveries">
+    <div class="admin-layout">
+        <aside class="sidebar"><a class="admin-brand" href="dashboard.html"><img src="../v2/logo-flanora.png"
+                    alt="Flanora"><span>FLANORA<small>operations portal</small></span></a>
+            <nav class="sidebar-nav"><a href="dashboard.html">Dashboard</a><a href="stores.html">Stores</a><a
+                    aria-current="page" href="deliveries.html">Deliveries</a></nav><button class="logout-btn"
+                type="button">Log out</button>
+        </aside>
+        <main class="admin-main">
+            <header class="topbar">
+                <h1>Deliveries</h1>
+                <div class="topbar-meta"><span class="user-name"></span><span class="role-chip role-name"></span></div>
+            </header>
+            <div class="page">
+                <div class="page-heading">
+                    <div><span class="eyebrow">Field execution</span>
+                        <h2>Finish the handoff.</h2>
+                    </div><a class="btn btn-primary" href="stores.html">Find a store</a>
+                </div>
+                <section class="panel">
+                    <div class="notice">Status transitions are checked by the local API. Failed and rescheduled
+                        deliveries need a reason.</div>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Stop</th>
+                                    <th>Assigned to</th>
+                                    <th>Scheduled</th>
+                                    <th>Status</th>
+                                    <th>Update</th>
+                                </tr>
+                            </thead>
+                            <tbody id="deliveryList">
+                                <tr>
+                                    <td colspan="5">
+                                        <div class="empty">Loading deliveries…</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <nav class="mobile-nav"><a href="dashboard.html"><b>⌂</b>Dashboard</a><a href="stores.html"><b>□</b>Stores</a><a
+            aria-current="page" href="deliveries.html"><b>→</b>Deliveries</a><a class="logout-btn" href="#"><b>×</b>Log
+            out</a></nav>
+    <p class="toast" id="toast" hidden></p>
+    <script src="admin.js"></script>
+</body>
+
+</html>

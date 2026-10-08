@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Store form | Operations</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body data-page="store-form">
+    <div class="admin-layout">
+        <aside class="sidebar"><a class="admin-brand" href="dashboard.html"><img src="../v2/logo-flanora.png"
+                    alt="Flanora"><span>FLANORA<small>operations portal</small></span></a>
+            <nav class="sidebar-nav"><a href="dashboard.html">Dashboard</a><a aria-current="page"
+                    href="stores.html">Stores</a><a href="deliveries.html">Deliveries</a></nav><button
+                class="logout-btn" type="button">Log out</button>
+        </aside>
+        <main class="admin-main">
+            <header class="topbar">
+                <h1 id="storeTitle">Add store</h1>
+                <div class="topbar-meta"><span class="user-name"></span><span class="role-chip role-name"></span></div>
+            </header>
+            <div class="page">
+                <div class="page-heading">
+                    <div><span class="eyebrow">Store record</span>
+                        <h2 id="storeHeading">Add store</h2>
+                    </div><a class="btn btn-quiet" href="stores.html">Back to stores</a>
+                </div>
+                <div class="grid two-col">
+                    <section class="panel">
+                        <form id="storeForm">
+                            <div class="field-grid">
+                                <div class="field field-full"><label for="shop_name">Shop name *</label><input
+                                        id="shop_name" name="shop_name" required></div>
+                                <div class="field"><label for="contact_person">Contact person</label><input
+                                        id="contact_person" name="contact_person"></div>
+                                <div class="field"><label for="phone">Phone</label><input id="phone" name="phone"
+                                        type="tel"></div>
+                                <div class="field field-full"><label for="address">Address</label><textarea id="address"
+                                        name="address"></textarea></div>
+                                <div class="field"><label for="order_size_tier">Order size</label><select
+                                        id="order_size_tier" name="order_size_tier">
+                                        <option value="">Select tier</option>
+                                        <option value="small">Small</option>
+                                        <option value="medium">Medium</option>
+                                        <option value="large">Large</option>
+                                    </select></div>
+                                <div class="field"><label for="order_quantity">Quantity (jars/crates)</label><input
+                                        id="order_quantity" name="order_quantity" type="number" min="0"></div>
+                                <div class="field"><label for="latitude">Latitude</label><input id="latitude"
+                                        name="latitude" inputmode="decimal" placeholder="10.5276"></div>
+                                <div class="field"><label for="longitude">Longitude</label><input id="longitude"
+                                        name="longitude" inputmode="decimal" placeholder="76.2144"></div>
+                                <div class="field"><label for="location_accuracy_m">GPS accuracy (metres)</label><input
+                                        id="location_accuracy_m" name="location_accuracy_m" type="number" min="0"></div>
+                                <div class="field field-full"><label for="remark">Opening remark</label><textarea
+                                        id="remark" name="remark"
+                                        placeholder="Useful context for the next visit"></textarea></div>
+                            </div>
+                            <div class="notice">For the local MVP, use the current-location button or enter coordinates
+                                manually. A production map picker can replace this block without changing the API.</div>
+                            <div class="form-actions"><button class="btn btn-danger" id="deleteStore"
+                                    type="button">Delete</button><button class="btn btn-primary" type="submit">Save
+                                    store</button></div>
+                        </form>
+                    </section>
+                    <aside class="grid">
+                        <section class="panel">
+                            <h3>Location preview</h3><button class="btn btn-quiet" id="useLocation" type="button">Use my
+                                current location</button>
+                            <div class="map-box" style="margin-top:14px"><span>Map preview appears after coordinates are
+                                    saved.</span></div>
+                        </section>
+                        <section class="panel" id="visitPanel" hidden>
+                            <h3>Record a visit</h3>
+                            <form id="visitForm">
+                                <div class="field"><label for="outcome">Outcome</label><select id="outcome"
+                                        name="outcome">
+                                        <option value="productive">Productive</option>
+                                        <option value="follow_up">Follow-up</option>
+                                        <option value="no_order">No order</option>
+                                        <option value="other">Other</option>
+                                    </select></div>
+                                <div class="field"><label for="visitRemark">Visit remark</label><textarea
+                                        id="visitRemark" name="remark"></textarea></div><button class="btn btn-primary"
+                                    type="submit">Record visit</button>
+                            </form>
+                            <div class="activity" id="history" style="margin-top:18px"></div>
+                        </section>
+                        <section class="panel" id="deliveryPanel" hidden>
+                            <h3>Create delivery</h3>
+                            <form id="deliveryForm">
+                                <div class="field"><label for="scheduled_for">Scheduled date</label><input
+                                        id="scheduled_for" name="scheduled_for" type="date"></div>
+                                <button class="btn btn-primary" type="submit">Create pending delivery</button>
+                            </form>
+                        </section>
+                    </aside>
+                </div>
+            </div>
+        </main>
+    </div>
+    <nav class="mobile-nav"><a href="dashboard.html"><b>⌂</b>Dashboard</a><a aria-current="page"
+            href="stores.html"><b>□</b>Stores</a><a href="deliveries.html"><b>→</b>Deliveries</a><a class="logout-btn"
+            href="#"><b>×</b>Log out</a></nav>
+    <p class="toast" id="toast" hidden></p>
+    <script src="admin.js"></script>
+</body>
+
+</html>
