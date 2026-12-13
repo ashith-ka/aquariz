@@ -73,6 +73,7 @@ No build step needed. Upload the directory contents to any static host. Ensure `
 - **GitHub Pages**
 - **Netlify**
 - **Vercel**
+- 
 - **Traditional Apache / Nginx / cPanel Hosting**
 
 ---
